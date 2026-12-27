@@ -55,6 +55,8 @@
                 Control, Security, Responsibility.
                 
                 By self-hosting my own data, and syncing i hope to achieve further digital sovernty and responsibility over my data and I have documented my journey and process in doing so below, i can only hope anyone reading this page will take the initiative to follow through and do this on your own, you never know you might just learn something.
+</br></br></br>
+I plan to tackle these aspects by setting up Syncthing between a directory on my phone and laptop for syncing Audiobooks, a keepass password file, and my obsidian notes. For storage, I plan on getting up a NAS using TrueNAS, configuring Nextcloud for a userfriendly UI and exposing an endpoint via tailscale to allow remote access
 
                 </p>
 
@@ -71,18 +73,19 @@
         <div class="about-container">
             <div class="about-text">
             <p>
-            We are not going to need very powerful hardware to be honest. For syncing in particular any old computer will be more than enough for running sync servers, and for hosting storage, a large hardware will be good and enough space to upgrade in the future with NMVE / SATA SSDs or an additional HDD. Lastly, if you plan on creating another instance for running say jellyfin for hosting your own media (videos, images), you may want to consider a slightly better cpu with integrated graphics, alternatively you can pick up a really cheap gpu that will do the job, this is potentially needed for video encoding, however mostly wont be needed.
+            
             
             Hardware Used:
             <list>
-            <ln></ln>
+            <ln>HP Microserver (Had free access, however a old PC would work fine</ln>
+            <ln>GL Inet Flint 2 (for Tailscale)</ln>
             </list>
             </p>
             </br></br>
             <p>
-            Now that we have the hardware sorted we are going to need a Hypervisor to run our servers on. At the time of writing a solid opensource choice is Proxmox VE.
+            Now that we have the hardware sorted we are going 
             
-            To get started we are going to need to create a bootable drive with Proxmox on it, so go ahead and download the <a href="https://enterprise.proxmox.com/iso/proxmox-ve_9.2-1.iso">ISO</a> We will then need a USB with a few GB of Space, personally mines has 31GB, but you will not need this much. To create a bootable drive on windows we can use <a href="https://rufus.ie/en/">Rufus</a>. If you are on linux, like me, we will use usb-creator-gtk (get it via apt if it isnt installed). For both Rufus and Startup Disk, we select the installed ISO and the drive we want to write to. This will take a minute or so to finish up.
+            To create a bootable drive on windows we can use <a href="https://rufus.ie/en/">Rufus</a>. If you are on linux, like me, we will use usb-creator-gtk (get it via apt if it isnt installed). For both Rufus and Startup Disk, we select the installed ISO and the drive we want to write to. This will take a minute or so to finish up.
             </p>
             
 
@@ -104,20 +107,10 @@
 
     <span class="anchor-target" id="projects-anchor"></span>
     <section id="Password">
-        <h2>Password Sync</h2>
+        <h2>Password and Obsidian Sync</h2>
         <div class="about-container">
             <div class="about-text">
 
-            </div>
-        </div>
-    </section>
-
-    <span class="anchor-target" id="projects-anchor"></span>
-    <section id="Obsidian">
-        <h2>Obsidian Sync</h2>
-        <div class="about-container">
-            <div class="about-text">
-            
             </div>
         </div>
     </section>
